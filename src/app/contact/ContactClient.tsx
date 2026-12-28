@@ -63,7 +63,7 @@ export default function Contact() {
                   <MapPin size={18} />
                 </span>
                 <div className={styles.contactText}>
-                  <strong>Dispatch Hub</strong>
+                  <strong>Head Office</strong>
                   <span>{SITE_CONFIG.streetAddress || SITE_CONFIG.city}</span>
                 </div>
               </div>

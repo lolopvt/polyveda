@@ -10,7 +10,7 @@ const resolvedPhone = envPhone || defaultPhone;
 export const SITE_CONFIG = {
   brandName: 'Polyveda',
   baseUrl: 'https://polyveda.com',
-  email: 'suparshv@polyveda.com',
+  email: 'business@polyveda.com',
   phone: resolvedPhone,
   whatsappNumber: envWhatsapp || resolvedPhone.replace(/\D/g, ''),
   city: 'Mumbai, India',
